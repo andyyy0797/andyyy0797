@@ -5,7 +5,7 @@ I'm Andy from Hong Kong
 - 🇭🇰 From HK
 - 🎓 Studying Computer Science
 - 🤖 Indie Dev
-- ➕ [More about me](https://me.4ndyw.com)
+- ➕ [More about me](https://4ndyw.com)
 
 ## 🛠️ Stacks
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
