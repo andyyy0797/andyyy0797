@@ -6,7 +6,7 @@
     <a href="https://4ndyw.com">
       <img src="https://img.shields.io/badge/Portfolio-4ndyw.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <a href="https://github.com/andyyy0797">
       <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
